@@ -21,13 +21,13 @@ Other 60-30-10 skills tell Claude to follow the rule. This one also checks the r
 **Claude Code**
 
 ```bash
-git clone https://github.com/ahmo477/60-30-10-design-skill ~/.claude/skills/60-30-10-design
+git clone https://github.com/Ahmo477/60-30-10-design-skill ~/.claude/skills/60-30-10-design
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/ahmo477/60-30-10-design-skill "$env:USERPROFILE\.claude\skills\60-30-10-design"
+git clone https://github.com/Ahmo477/60-30-10-design-skill "$env:USERPROFILE\.claude\skills\60-30-10-design"
 ```
 
 **Claude.ai / Claude desktop:** download the repo as a ZIP and upload it under
